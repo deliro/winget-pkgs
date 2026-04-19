@@ -1,0 +1,12 @@
+PackageIdentifier: Deliro.Mt
+PackageVersion: 0.2.0
+InstallerType: portable
+Commands:
+  - mt
+ReleaseDate: 2026-04-19
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/deliro/mt/releases/download/v0.2.0/mt-x86_64-pc-windows-msvc.exe
+    InstallerSha256: D56C7BA0ED4CE81E8342C27C6528C16BFE84B14E6CF4EB4626CE52428F2BFC9B
+ManifestType: installer
+ManifestVersion: 1.6.0
